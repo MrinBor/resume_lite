@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroHub: Crop Recommender</title>
+    <style>
+        body,
+        html {
+            height: 100%;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-image: url('https://www.superiorwallpapers.com/spring/good-morning-spring-season-hd-nature-wallpaper_1600x900.jpg');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .form-container {
+            width: 90%;
+            max-width: 500px;
+            padding: 20px;
+            background:linear-gradient(135deg,rgb(26, 59, 247),rgb(49, 248, 66),lime);
+            filter: blur(10);
+            filter: opacity(80%);
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: rgb(255, 255, 255);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color:rgb(0, 0, 0);
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #1b75fd;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        .submit {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #ffffff;
+            color: rgb(0, 0, 0);
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .submit:hover {
+            background-color: #0936ff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form-container">
+        <h1>AgroHub: Crop Recommender</h1>
+        <form action="/predict" method="post">
+            <label for="N">Nitrogen:</label>
+            <input name="N" type="text">
+            <label for="P">Phosphorus:</label>
+            <input name="P" type="text">
+            <label for="K">Potassium:</label>
+            <input name="K" type="text">
+            <label for="temperature">Temperature:</label>
+            <input name="temperature" type="text">
+            <label for="humidity">Humidity:</label>
+            <input name="humidity" type="text">
+            <label for="Ph">Ph:</label>
+            <input name="ph" type="text">
+            <label for="rainfall">Rainfall:</label>
+            <input name="rainfall" type="text">
+            <input name="predict" value="Submit" type="submit" class="submit">
+        </form>
+    </div>
+</body>
+
+</html>
